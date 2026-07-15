@@ -8,7 +8,7 @@
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Start_Here-111827?style=for-the-badge)](https://paon1.github.io/)
 [![Live Demo](https://img.shields.io/badge/Live_Demo-Operational_Listening-0f766e?style=for-the-badge)](https://github.com/PaOn1/harmonyri-operational-listening)
-[![HarmonyRI](https://img.shields.io/badge/HarmonyRI-Website-0ea5a4?style=for-the-badge)](https://harmonyri.com)
+[![HarmonyRI](https://img.shields.io/badge/HarmonyRI-Website-0ea5a4?style=for-the-badge)](https://paon1.github.io/)
 [![Email](https://img.shields.io/badge/Contact-raybryantmedia%40gmail.com-374151?style=for-the-badge)](mailto:raybryantmedia@gmail.com)
 
 </div>
@@ -153,6 +153,6 @@ Based in **Wilton, Connecticut**.
 
 ### Build carefully. Explain clearly. Listen first.
 
-[Portfolio](https://paon1.github.io/) · [GitHub](https://github.com/PaOn1) · [HarmonyRI](https://harmonyri.com) · [Email](mailto:raybryantmedia@gmail.com)
+[Portfolio](https://paon1.github.io/) · [GitHub](https://github.com/PaOn1) · [HarmonyRI](https://paon1.github.io/) · [Email](mailto:raybryantmedia@gmail.com)
 
 </div>
