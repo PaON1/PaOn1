@@ -2,91 +2,91 @@
 
 # Raymond Bryant
 
-### Applied AI Systems Builder · Educator · Published Technical Author
+### Applied AI Systems Builder · Music Technologist · Educator
 
-**Local-first, explainable, human-governed intelligent systems that listen before they act.**
+**I help turn emerging technology into working systems people can understand, use, and trust.**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Start_Here-111827?style=for-the-badge)](https://paon1.github.io/)
-[![Live Demo](https://img.shields.io/badge/Live_Demo-Operational_Listening-0f766e?style=for-the-badge)](https://github.com/PaOn1/harmonyri-operational-listening)
-[![HarmonyRI](https://img.shields.io/badge/HarmonyRI-Website-0ea5a4?style=for-the-badge)](https://paon1.github.io/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-111827?style=for-the-badge)](https://paon1.github.io/)
+[![Playable Doodles](https://img.shields.io/badge/Playable_Doodles-Open_Project-7c3aed?style=for-the-badge)](https://github.com/PaON1/playable-doodles)
+[![WRM Core Kit](https://img.shields.io/badge/WRM_Core_Kit-Explore-0f766e?style=for-the-badge)](https://github.com/PaON1/wrm_core_kit_public)
 [![Email](https://img.shields.io/badge/Contact-raybryantmedia%40gmail.com-374151?style=for-the-badge)](mailto:raybryantmedia@gmail.com)
 
 </div>
 
 ---
 
-## Start here
+## What I build
 
-I build working prototypes that explore how intelligent systems can detect change, preserve evidence, recognize recovery, explain their posture, and defer to human judgment when uncertainty matters.
+My work sits at the intersection of **applied AI, distributed systems, music, education, and real-world operations**.
 
-My work joins three worlds that are too often separated:
+I am interested in a practical question:
 
-- **Applied AI and software prototyping**
-- **Education and technical communication**
-- **Operations, maintenance, and real-world systems**
+> How do we make intelligent systems more useful without making them less understandable, less accountable, or less human?
 
-### For hiring managers
-
-1. Visit the [portfolio landing page](https://paon1.github.io/).
-2. Open the [Operational Listening repository](https://github.com/PaOn1/harmonyri-operational-listening).
-3. Review the selected projects below.
-4. Contact me at [raybryantmedia@gmail.com](mailto:raybryantmedia@gmail.com).
+That has led to projects ranging from local-first AI infrastructure and evidence-aware control systems to an iPhone instrument where a drawing becomes something you can play.
 
 ---
 
-## Featured work
+## Featured public work
 
-### Operational Listening
+### 🎨🎵 [Playable Doodles](https://github.com/PaON1/playable-doodles)
 
-A product-style demonstration of an intelligent system that observes changing conditions, records evidence, recognizes recovery, and keeps a human in the decision loop.
+**Draw it. Touch it. Play it.**
 
-**Focus:** explainable AI, operational intelligence, human governance, product communication  
-**Repository:** [harmonyri-operational-listening](https://github.com/PaOn1/harmonyri-operational-listening)
+A native iPhone/iPad musical sketchbook built with Swift, SwiftUI, AVAudioEngine, procedural synthesis, multi-touch interaction, local persistence, recording, looping, and WAV export.
 
-### Thermal Listening Lab
+Current direction: product hardening → TestFlight → App Store.
 
-A local simulation environment for comparing baseline, threshold, PID, and evidence-aware control strategies across changing thermal conditions.
-
-**Focus:** control systems, sensor trust, safety, recovery, explainability
-
-### WRM Integration Spine
-
-A lightweight JSONL event architecture connecting signal, system posture, memory, human gates, and reporting.
-
-**Flow:** `signal → posture → memory → human gate → report`
-
-### Listening Systems Lab
-
-A school-safe AI literacy environment designed to teach students how intelligent systems observe, interpret, defer, recover, and explain.
-
-**Focus:** AI education, privacy, evidence, human-in-the-loop design
-
-### Local-first Node Network
-
-A small distributed Raspberry Pi environment for experimenting with local inference, system observation, evidence logging, and restrained automation.
-
-**Focus:** Linux, networking, Python, local AI, distributed systems
+`Swift` · `SwiftUI` · `AVFoundation` · `Audio DSP` · `Creative coding` · `HCI`
 
 ---
 
-## Current research
+### 🌊 [WRM Core Kit](https://github.com/PaON1/wrm_core_kit_public)
 
-### Waveform Resonance Mechanics
+A small, inspectable research kit for experimenting with **trust pulses, coherence, changing system state, and restrained automation** in distributed systems.
 
-Waveform Resonance Mechanics is an experimental framework for reasoning about change, context, trust, recovery, and restraint in distributed intelligent systems.
+The point is not to hide intelligence behind a service. The point is to make the system observable enough that other people can inspect, challenge, and extend it.
 
-It asks a practical question:
+`Python` · `Distributed systems` · `Explainable AI` · `Local-first` · `Human-in-the-loop`
 
-> How should an intelligent system decide when to act, when to wait, and when to ask for human judgment?
+---
 
-Working concepts include:
+### 🧊 [Freezer Starter](https://github.com/PaON1/freezer-starter)
 
-- drift and recovery detection
-- reference frames and contextual memory
-- trust arcs
-- evidence before automation
-- deferral as a positive system capability
-- local-first operation
+An offline-first mesh presence demo: nodes broadcast state, a local hub tracks live/stale/missing behavior, drift can be injected, and optional Ollama grounding stays on the machine.
+
+`Python` · `Flask` · `UDP` · `Local AI` · `Mesh systems` · `Ollama`
+
+---
+
+## Research and prototypes
+
+A larger body of work is being prepared for public release, including:
+
+- **Thermal Listening Lab** — compares baseline, threshold, PID, and evidence-aware controllers under drift, moving hotspots, recovery, sensor faults, and actuator mismatch.
+- **WRM Integration Spine** — a lightweight event architecture: `signal → posture → memory → human gate → report`.
+- **Listening Systems Lab** — an AI-literacy environment for teaching observation, uncertainty, recovery, privacy, and human judgment.
+- **Relational Music Research** — experiments asking whether transformations and interval structure can carry useful information independent of absolute labels.
+- **Local-first node networks** — Raspberry Pi systems for local inference, observation, evidence logging, and distributed experimentation.
+
+The recurring theme is simple: **listen before acting; preserve evidence; treat uncertainty as information.**
+
+---
+
+## Resonant Systems Collective
+
+I also work with people and organizations that are trying to make sense of AI in practice.
+
+That can mean:
+
+- turning an idea into a working prototype
+- connecting AI tools to an existing workflow
+- translating between technical teams and non-technical users
+- designing local-first or privacy-conscious systems
+- debugging the gap between “the tool can do this” and “the organization can actually use this”
+- teaching teams how the system works so they are not dependent on magic
+
+**The goal is usable capability, not AI theater.**
 
 ---
 
@@ -103,7 +103,7 @@ Working concepts include:
 
 ---
 
-## Publication
+## Published writing
 
 **“Resonark: Beyond the Interrupt — AI, Harmony, and the Future of Intelligence”**  
 *2600: The Hacker Quarterly*, Fall 2025  
@@ -111,41 +111,9 @@ Published as **Orpheus Node** with the Resonant Synthesis Collective.
 
 ---
 
-## Background
+## Tools
 
-My professional work spans more than thirty years across:
-
-- applied AI systems and technical prototyping
-- education and curriculum development
-- campus operations and facilities
-- entrepreneurship and project leadership
-- music performance and production
-- technical writing and public communication
-
-That combination shapes how I build: systems must work in the world, make sense to the people using them, and remain accountable to evidence.
-
----
-
-## Tools and technologies
-
-`Python` · `JavaScript` · `HTML/CSS` · `Linux` · `Bash` · `Git/GitHub` · `JSON/JSONL` · `Raspberry Pi` · `Ollama` · `Local LLMs` · `Ansible` · `Networking` · `Human-in-the-loop systems`
-
----
-
-## Currently seeking
-
-I am especially interested in opportunities involving:
-
-- applied AI systems
-- technical program leadership
-- AI adoption and education
-- operational intelligence
-- technical training
-- innovation labs
-- research support
-- human-centered and explainable AI
-
-Based in **Wilton, Connecticut**.
+`Python` · `Swift` · `JavaScript` · `HTML/CSS` · `Linux` · `Bash` · `Git/GitHub` · `JSON/JSONL` · `Raspberry Pi` · `Ollama` · `Local LLMs` · `Ansible` · `Networking` · `AVAudioEngine`
 
 ---
 
@@ -153,6 +121,6 @@ Based in **Wilton, Connecticut**.
 
 ### Build carefully. Explain clearly. Listen first.
 
-[Portfolio](https://paon1.github.io/) · [GitHub](https://github.com/PaOn1) · [HarmonyRI](https://paon1.github.io/) · [Email](mailto:raybryantmedia@gmail.com)
+[Portfolio](https://paon1.github.io/) · [Playable Doodles](https://github.com/PaON1/playable-doodles) · [WRM Core Kit](https://github.com/PaON1/wrm_core_kit_public) · [Email](mailto:raybryantmedia@gmail.com)
 
 </div>
